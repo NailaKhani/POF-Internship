@@ -5,7 +5,6 @@ Welcome to my internship repository! I am **Naila Bibi**, currently completing a
 ## 📅 Internship Details
 - **Organization:** Pakistan Ordnance Factories (POF)
 - **Department:** IT / Software Development (POFIT)
-- **Duration:** 10-Aug-2026 to 21-Sep-2026 (6 Weeks)
 - **Core Focus:** PHP, Laravel, MVC Architecture, REST APIs, and Web Development.
 
 ## 📁 Repository Structure
