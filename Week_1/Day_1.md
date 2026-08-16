@@ -1,6 +1,6 @@
 # Day 1: Introduction to Web Architecture & Environment Setup
 
-**Date:** 16-Aug-2026
+**Date:** 11-Aug-2026
 **Topic:** Fundamentals of Web Development, HTTP, MVC, and Tools.
 
 ---
