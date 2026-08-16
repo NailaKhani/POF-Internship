@@ -97,7 +97,7 @@ class Intern extends Employee {
     }
 }
 
-$emp = new Employee("Mr. Ahmad", "POF");
+$emp = new Employee("Mr. Babar", "POF");
 $intern = new Intern("Naila", "POF", 6);
 
 echo $emp->getDetails();    // Mr. Ahmad works at POF.
