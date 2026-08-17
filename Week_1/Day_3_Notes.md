@@ -170,3 +170,7 @@ $user = new User("Naila");
 ---
 
 **Practical Task:** Build simple PHP classes using all OOP concepts above.
+
+## Output Screenshot
+
+![Day 3 Output](screenshots/day3_output.png)

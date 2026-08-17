@@ -104,3 +104,7 @@ php artisan <command>
 ---
 
 **Practical Task:** Create the first Laravel project using Composer.
+
+## Output Screenshot
+
+![Day 4 Laravel Default Welcome Page](screenshots/day4_laravel_welcome.png)

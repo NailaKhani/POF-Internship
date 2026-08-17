@@ -153,3 +153,14 @@ Instead of copying the `<head>`, navbar, and footer in every page, we create one
 ---
 
 **Practical Task:** Build a multi-page website (Home, About, Contact) using Routes, Controllers, and Blade Templates.
+
+## Output Screenshots
+
+### Home Page
+![Home Page](screenshots/day5_home.png)
+
+### About Page
+![About Page](screenshots/day5_about.png)
+
+### Contact Page
+![Contact Page](screenshots/day5_contact.png)

@@ -91,3 +91,8 @@ echo greetUser("Naila");
 
 ---
 **Practical Task:** Write basic PHP logic using all the concepts above.
+
+
+## Output Screenshot
+
+![Day 2 Output](screenshots/day2_output.png)

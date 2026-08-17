@@ -34,7 +34,7 @@ class Department {
     }
 }
 
-$itDept = new Department("POFIT", "Mr. Khan", 30);
+$itDept = new Department("POFIT", "Mr. Babar", 30);
 echo $itDept->getInfo() . "<br>";
 echo $itDept->getDepartmentSize() . "<br><br>";
 
