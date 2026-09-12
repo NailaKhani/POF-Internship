@@ -1,0 +1,12 @@
+# Laravel vendor directories (very large, not needed on GitHub)
+(Naila Bibi)Week-3/Week_3_Tasks/Laravel_App/vendor/
+(Naila Bibi)Week-3/Week_3_Tasks/Laravel_App/node_modules/
+(Naila Bibi)Week-3/Week_3_Tasks/Laravel_App/storage/app/public/
+(Naila Bibi)Week-3/Week_3_Tasks/Laravel_App/.env
+
+# Temp Word files
+~$*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
